@@ -1137,6 +1137,50 @@
       "reference" : "IOM 1998；EFSA 2014 葉酸 DRV 意見",
       "riskAboveUL" : "caution",
       "zh" : "甲基葉酸（5-MTHF）"
+    },
+    {
+      "aliases" : [
+        "d-alpha-tocopher",
+        "d-α-tocopher",
+        "rrr-alpha-tocopher",
+        "rrr-α-tocopher",
+        "d-α-生育",
+        "dα-生育",
+        "rrr-α-生育",
+        "天然維生素e",
+        "天然型維生素e",
+        "天然維他命e",
+        "d-α-トコフェロール"
+      ],
+      "countsTowardUL" : true,
+      "key" : "vitE.natural",
+      "note" : "1 IU＝0.67 mg α-生育醇；上限 1,000 mg 約等於 1,500 IU 天然型。高劑量補充劑與出血風險有關，吃抗凝血藥的人尤其要注意。",
+      "nutrientKey" : "vitE",
+      "reference" : "FDA 2019 單位換算指引；NIH ODS 維生素E 消費者版（UL 1,000 mg ≈ 1,500 IU 天然型）",
+      "riskAboveUL" : "caution",
+      "zh" : "天然型維生素E（d-α-生育醇）"
+    },
+    {
+      "aliases" : [
+        "dl-alpha-tocopher",
+        "dl-α-tocopher",
+        "all-rac-alpha-tocopher",
+        "all-rac-α-tocopher",
+        "all-rac",
+        "dl-α-生育",
+        "dlα-生育",
+        "合成維生素e",
+        "合成型維生素e",
+        "合成維他命e",
+        "dl-α-トコフェロール"
+      ],
+      "countsTowardUL" : true,
+      "key" : "vitE.synthetic",
+      "note" : "活性約是天然型的一半：參考量 1 IU＝0.45 mg；但上限算的是全部 α-生育醇，1,000 mg 約等於 1,100 IU 合成型，所以跟上限比時 1 IU 約 0.91 mg。",
+      "nutrientKey" : "vitE",
+      "reference" : "FDA 2019 單位換算指引；NIH ODS 維生素E 消費者版（UL ≈ 1,100 IU 合成型）",
+      "riskAboveUL" : "caution",
+      "zh" : "合成型維生素E（dl-α-生育醇）"
     }
   ],
   "labItems" : [
@@ -1755,7 +1799,7 @@
       },
       "iuFactor" : 0.67,
       "key" : "vitE",
-      "note" : "以 α-生育醇當量（mg α-TE）計；IU 換算採天然型 1 IU = 0.67 mg。IOM 註明 UL 適用於補充劑中任何形式的 α-生育醇。",
+      "note" : "以 α-生育醇當量（mg α-TE）計。IU 換算看形式：天然型 1 IU＝0.67 mg；合成型參考量 1 IU＝0.45 mg、跟上限比時約 0.91 mg（UL 1,000 mg ≈ 1,100 IU 合成型）；看不出形式時兩邊都取不樂觀的那個並標待確認。IOM 註明 UL 適用於補充劑中任何形式的 α-生育醇。",
       "rda" : 12,
       "ul" : 1000,
       "ulScope" : "supplementalAndFortified",
@@ -3733,6 +3777,6 @@
     }
   ],
   "schema" : 2,
-  "updatedAt" : "2026-09-08",
-  "version" : 10
+  "updatedAt" : "2026-11-05",
+  "version" : 11
 }
