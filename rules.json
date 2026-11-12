@@ -121,7 +121,7 @@
       "group" : "生活與生育",
       "key" : "planningPregnancy",
       "label" : "備孕",
-      "note" : "每日 400 µg 葉酸；避開高劑量既成維生素A 與口服 A 酸。"
+      "note" : "準備懷孕前一個月起每日 600 µg 葉酸；避開高劑量既成維生素A 與口服 A 酸。"
     },
     {
       "group" : "生活與生育",
@@ -2617,7 +2617,7 @@
       ],
       "en" : "Omega-3 (EPA+DHA)",
       "key" : "omega3",
-      "note" : "沒有 UL。美國 FDA 建議補充品 EPA+DHA 每日不超過 2 g，EFSA 認為 5 g 以下無安全疑慮；這裡以 3000 mg 當提醒門檻。",
+      "note" : "沒有 UL。美國 FDA 認為補充品 EPA+DHA 每日 5 g 以下安全（2019），EFSA 也認為 5 g 以下無安全疑慮；這裡以 3000 mg 當提醒門檻。",
       "ul" : 3000,
       "ulScope" : "total",
       "ulSource" : "custom",
@@ -2684,7 +2684,7 @@
       ],
       "en" : "Coenzyme Q10",
       "key" : "coq10",
-      "note" : "食藥署對膠囊錠狀食品的每日食用限量為 30 mg。15 歲以下、孕婦、哺乳期與服用抗凝血劑者不宜。",
+      "note" : "食藥署規定食品中輔酵素Q10 每日食用限量為 30 mg。15 歲以下、孕婦、哺乳期與服用抗凝血劑者不宜。",
       "ul" : 30,
       "ulScope" : "total",
       "ulSource" : "custom",
@@ -3128,13 +3128,13 @@
       "left" : [
         "drug:antibiotic"
       ],
-      "reason" : "抗生素會把剛吃下去的益生菌一起殺掉。療程期間可以繼續吃，但要錯開。",
+      "reason" : "抗生素會把剛吃下去的益生菌一起殺掉，一起吃等於白吃。療程中要不要繼續吃益生菌，先問開藥的醫師或藥師。",
       "right" : [
         "probiotic"
       ],
       "severity" : 1,
-      "source" : "台灣藥師公會用藥指導",
-      "title" : "抗生素跟益生菌隔 2–3 小時"
+      "source" : "Am J Health Syst Pharm 2010 — Probiotics（Williams）",
+      "title" : "抗生素跟益生菌至少隔 2 小時"
     },
     {
       "hours" : 0.5,
@@ -3194,7 +3194,7 @@
         "coq10"
       ],
       "severity" : 1,
-      "source" : "NIH ODS — Coenzyme Q10",
+      "source" : "NIH NCCIH — Coenzyme Q10",
       "title" : "華法林加 Q10"
     },
     {
@@ -3252,7 +3252,7 @@
         "coq10"
       ],
       "severity" : 0,
-      "source" : "NIH ODS — Coenzyme Q10",
+      "source" : "NIH NCCIH — Coenzyme Q10",
       "title" : "Statin 配 Q10"
     },
     {
@@ -3658,7 +3658,7 @@
       "left" : [
         "condition:planningPregnancy"
       ],
-      "reason" : "國健署建議備孕與懷孕初期每日補充 400 µg 葉酸，預防胎兒神經管缺陷。有補很好，留意總量不要長期超過 1000 µg。",
+      "reason" : "國健署建議準備懷孕前一個月起到懷孕期間每日補充 600 µg 葉酸（一般育齡女性每日 400 µg），預防胎兒神經管缺陷。有補很好，留意補充劑的總量不要長期超過 1000 µg。",
       "right" : [
         "b9"
       ],
@@ -3777,6 +3777,6 @@
     }
   ],
   "schema" : 2,
-  "updatedAt" : "2026-11-05",
-  "version" : 11
+  "updatedAt" : "2026-11-12",
+  "version" : 12
 }
