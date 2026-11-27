@@ -1195,7 +1195,7 @@
       ],
       "en" : "Hemoglobin",
       "key" : "hb",
-      "note" : "偏低不一定是缺鐵，B12、葉酸不足或其他原因也會；要看鐵蛋白與 MCV 一起判斷。",
+      "note" : "偏低的原因不只一種，要由醫師看整份報告判斷。",
       "nutrientsWhenHigh" : [
 
       ],
@@ -1215,7 +1215,7 @@
       ],
       "en" : "MCV",
       "key" : "mcv",
-      "note" : "紅血球偏小常見於缺鐵，偏大常見於 B12 或葉酸不足。",
+      "note" : "MCV 是紅血球的平均大小。",
       "nutrientsWhenHigh" : [
         "b12",
         "b9"
@@ -1233,7 +1233,7 @@
       ],
       "en" : "Ferritin",
       "key" : "ferritin",
-      "note" : "身體存鐵量的指標。偏高不代表鐵太多，發炎、肝病也會讓它升高。",
+      "note" : "身體存鐵量的指標。",
       "nutrientsWhenHigh" : [
 
       ],
@@ -1328,7 +1328,7 @@
       ],
       "en" : "Albumin",
       "key" : "albumin",
-      "note" : "偏低跟蛋白質攝取不足有關，但肝病、腎病、發炎也會讓它降。",
+      "note" : "偏低的原因不只一種，要由醫師看整份報告判斷。",
       "nutrientsWhenHigh" : [
 
       ],
@@ -1364,7 +1364,7 @@
       ],
       "en" : "Calcium",
       "key" : "calcium",
-      "note" : "偏高時鈣片跟維生素D 都要先停下來問醫師。",
+      "note" : "上面列出櫃子裡含鈣、維生素D 的東西。回診時把這份報告和「回診前整理」一起給醫師看，問要不要調整。",
       "nutrientsWhenHigh" : [
         "ca",
         "vitD"
@@ -1415,7 +1415,7 @@
       ],
       "en" : "Potassium",
       "key" : "potassium",
-      "note" : "偏高時含鉀的補充劑與電解質飲品要先停，問醫師。",
+      "note" : "上面列出櫃子裡含鉀的東西；電解質飲品也常含鉀。回診時把這份報告和「回診前整理」一起給醫師看，問要不要調整。",
       "nutrientsWhenHigh" : [
         "k"
       ],
@@ -1466,15 +1466,9 @@
         "e-gfr",
         "gfr"
       ],
-      "conditionHint" : {
-        "about" : "腎臟功能",
-        "condition" : "kidney",
-        "source" : "KDIGO 2012 慢性腎臟病指引（eGFR < 60 持續三個月以上）；國健署 慢性腎臟病健康管理手冊",
-        "when" : "low"
-      },
       "en" : "eGFR",
       "key" : "egfr",
-      "note" : "腎臟功能的指標。一次偏低不等於腎臟病，要看是不是持續三個月以上、有沒有蛋白尿。",
+      "note" : "估算腎臟過濾能力的檢驗。數值的意思請問醫師。",
       "nutrientsWhenHigh" : [
 
       ],
@@ -1493,15 +1487,9 @@
         "cre",
         "cr"
       ],
-      "conditionHint" : {
-        "about" : "腎臟功能",
-        "condition" : "kidney",
-        "source" : "KDIGO 2012 慢性腎臟病指引；國健署 慢性腎臟病健康管理手冊",
-        "when" : "high"
-      },
       "en" : "Creatinine",
       "key" : "creatinine",
-      "note" : "偏高常見於腎臟功能下降，但肌肉量多、脫水、剛吃大量肉或補肌酸也會升。尿液肌酸酐是另一項，區間不同。",
+      "note" : "肌肉代謝產物，常跟 eGFR 一起看。有在補肌酸的話，回診時跟醫師說一聲。尿液肌酸酐是另一項，區間不同。",
       "nutrientsWhenHigh" : [
 
       ],
@@ -1517,15 +1505,9 @@
         "uricacid",
         "ua"
       ],
-      "conditionHint" : {
-        "about" : "尿酸代謝",
-        "condition" : "gout",
-        "source" : "中華民國風濕病醫學會 台灣痛風與高尿酸血症診治指引（2016）；ACR 2020 痛風治療指引",
-        "when" : "high"
-      },
       "en" : "Uric acid",
       "key" : "uricAcid",
-      "note" : "偏高不一定會痛風，但痛風的人尿酸幾乎都偏高。菸鹼酸、高劑量維生素C 會影響尿酸。",
+      "note" : "菸鹼酸、高劑量維生素C 會影響尿酸的數值。",
       "nutrientsWhenHigh" : [
 
       ],
@@ -1550,15 +1532,9 @@
         "alt",
         "gpt"
       ],
-      "conditionHint" : {
-        "about" : "肝臟",
-        "condition" : "liver",
-        "source" : "國健署 肝炎防治（ALT／AST 為肝細胞發炎指標）；ACG 2017 異常肝功能檢查臨床指引",
-        "when" : "high"
-      },
       "en" : "ALT",
       "key" : "alt",
-      "note" : "肝細胞發炎的指標。偏高的原因很多（脂肪肝、病毒性肝炎、藥物、酒），要由醫師判斷。",
+      "note" : "肝功能檢驗的一項，偏高的原因要由醫師判斷。",
       "nutrientsWhenHigh" : [
 
       ],
@@ -1583,15 +1559,9 @@
         "ast",
         "got"
       ],
-      "conditionHint" : {
-        "about" : "肝臟",
-        "condition" : "liver",
-        "source" : "國健署 肝炎防治；ACG 2017 異常肝功能檢查臨床指引",
-        "when" : "high"
-      },
       "en" : "AST",
       "key" : "ast",
-      "note" : "跟 ALT 一起看。AST 也存在肌肉與心臟，劇烈運動後會升。",
+      "note" : "肝功能檢驗的一項，劇烈運動後也會升。",
       "nutrientsWhenHigh" : [
 
       ],
@@ -1612,15 +1582,9 @@
         "hbaic",
         "a1c"
       ],
-      "conditionHint" : {
-        "about" : "血糖",
-        "condition" : "diabetes",
-        "source" : "美國糖尿病學會 ADA 診斷標準（HbA1c ≥ 6.5%）；中華民國糖尿病學會 糖尿病臨床照護指引（2022）",
-        "when" : "high"
-      },
       "en" : "HbA1c",
       "key" : "hba1c",
-      "note" : "反映最近兩三個月的平均血糖。是不是糖尿病要由醫師依標準判定，不是超出報告區間就算。",
+      "note" : "反映最近兩三個月的平均血糖。",
       "nutrientsWhenHigh" : [
 
       ],
@@ -1652,15 +1616,9 @@
         "fpg",
         "fbg"
       ],
-      "conditionHint" : {
-        "about" : "血糖",
-        "condition" : "diabetes",
-        "source" : "美國糖尿病學會 ADA 診斷標準（空腹血糖 ≥ 126 mg/dL）；中華民國糖尿病學會 糖尿病臨床照護指引（2022）",
-        "when" : "high"
-      },
       "en" : "Fasting glucose",
       "key" : "fastingGlucose",
-      "note" : "只認空腹（AC）那一項；飯後血糖的區間不同，不對照。一次偏高不等於糖尿病。",
+      "note" : "只認空腹（AC）那一項；飯後血糖的區間不同，不對照。",
       "nutrientsWhenHigh" : [
 
       ],
@@ -3093,7 +3051,7 @@
       "left" : [
         "drug:thyroid"
       ],
-      "reason" : "這些礦物質會綁住甲狀腺素，讓藥效變差。藥通常早上空腹先吃，礦物質移到中午以後。",
+      "reason" : "公開資料指出，這些礦物質會綁住甲狀腺素，讓藥吸收變少。藥的時間照醫師交代，不用動；你可以把含鈣、鐵、鎂的保健品排到跟藥隔 4 小時以上的時段。你那顆藥的間隔，藥師可以再幫你確認。",
       "right" : [
         "ca",
         "fe",
@@ -3101,7 +3059,7 @@
       ],
       "severity" : 2,
       "source" : "食藥署用藥安全／NIH ODS — Calcium",
-      "title" : "甲狀腺素跟鈣、鐵、鎂至少隔 4 小時"
+      "title" : "甲狀腺素跟鈣、鐵、鎂：資料建議隔 4 小時"
     },
     {
       "hours" : 2,
@@ -3110,7 +3068,7 @@
       "left" : [
         "drug:tetracyclineQuinolone"
       ],
-      "reason" : "四環黴素、喹諾酮類會被鈣鎂鐵鋅螯合，一起吃藥效大減。以藥師指示為準。",
+      "reason" : "公開資料指出，這類抗生素會被鈣、鎂、鐵、鋅綁住，一起吃藥吸收變少。抗生素照藥袋的時間吃；你可以把含這些礦物質的保健品排到隔 2 小時以上，或療程這幾天先不排。藥袋上寫了別的間隔的話，照藥袋。",
       "right" : [
         "ca",
         "fe",
@@ -3119,7 +3077,7 @@
       ],
       "severity" : 2,
       "source" : "食藥署用藥安全／NIH ODS",
-      "title" : "這類抗生素跟礦物質至少隔 2 小時"
+      "title" : "四環黴素、喹諾酮類抗生素跟礦物質：資料建議隔 2 小時"
     },
     {
       "hours" : 2,
@@ -3128,13 +3086,13 @@
       "left" : [
         "drug:antibiotic"
       ],
-      "reason" : "抗生素會把剛吃下去的益生菌一起殺掉，一起吃等於白吃。療程中要不要繼續吃益生菌，先問開藥的醫師或藥師。",
+      "reason" : "公開資料指出，抗生素會把剛吃下去的益生菌一起殺掉。你可以把益生菌排到跟抗生素隔 2 小時以上的時段。療程中要不要繼續吃益生菌，領藥時可以順便問藥師。",
       "right" : [
         "probiotic"
       ],
       "severity" : 1,
       "source" : "Am J Health Syst Pharm 2010 — Probiotics（Williams）",
-      "title" : "抗生素跟益生菌至少隔 2 小時"
+      "title" : "抗生素跟益生菌：資料建議至少隔 2 小時"
     },
     {
       "hours" : 0.5,
@@ -3143,7 +3101,7 @@
       "left" : [
         "drug:bisphosphonate"
       ],
-      "reason" : "雙磷酸鹽吸收極差，跟鈣鎂鐵一起幾乎吸收不到。早上空腹先吃藥，至少 30 分鐘後再吃別的。",
+      "reason" : "藥品仿單寫明這類藥吸收很差，跟鈣、鎂、鐵一起吃幾乎吸收不到，仿單要求空腹吃藥，至少 30 分鐘後才吃其他東西。你可以把鈣、鎂、鐵排到中午或晚上。藥怎麼吃，照你那盒的仿單和藥師說明。",
       "right" : [
         "ca",
         "fe",
@@ -3151,7 +3109,7 @@
       ],
       "severity" : 2,
       "source" : "藥品仿單（Fosamax 等）",
-      "title" : "骨鬆藥要空腹單獨先吃"
+      "title" : "骨鬆藥（雙磷酸鹽）跟鈣、鎂、鐵：仿單寫至少隔 30 分鐘"
     },
     {
       "id" : "warf-vitk",
@@ -3159,7 +3117,7 @@
       "left" : [
         "drug:warfarin"
       ],
-      "reason" : "維生素K 直接抵銷華法林。不是不能吃，而是每天的量要穩定、不要忽增忽減，並且讓開藥的醫師知道。",
+      "reason" : "公開資料指出，維生素K 會抵銷華法林的作用，資料建議每天吃到的量維持穩定。你可以固定同一罐、同一個量，不要時有時無；換罐或停吃時記在 App 裡，回診時「回診前整理」會列出來給醫師看。",
       "right" : [
         "vitK"
       ],
@@ -3173,7 +3131,7 @@
       "left" : [
         "drug:antithrombotic"
       ],
-      "reason" : "這些都會再拉長凝血時間，高劑量時出血風險上升。請告訴醫師你在吃這些。",
+      "reason" : "公開資料指出，這些高劑量時會再拉長凝血時間，出血風險上升。你可以把「回診前整理」給開抗凝血藥的醫師看，讓醫師知道你在吃哪幾樣、吃多少。",
       "right" : [
         "ginkgo",
         "omega3",
@@ -3181,7 +3139,7 @@
       ],
       "severity" : 1,
       "source" : "NIH ODS — Omega-3、Vitamin E",
-      "title" : "抗凝血藥加上魚油／維生素E／銀杏"
+      "title" : "抗凝血藥遇到魚油／維生素E／銀杏"
     },
     {
       "id" : "warf-coq10",
@@ -3189,13 +3147,13 @@
       "left" : [
         "drug:warfarin"
       ],
-      "reason" : "Q10 結構類似維生素K，可能削弱華法林。要吃請先問醫師並追蹤凝血指數。",
+      "reason" : "公開資料指出，Q10 結構類似維生素K，可能削弱華法林。已經在吃或想開始吃，讓開華法林的醫師知道（「回診前整理」會列出來），凝血指數要不要多驗由醫師決定。",
       "right" : [
         "coq10"
       ],
       "severity" : 1,
       "source" : "NIH NCCIH — Coenzyme Q10",
-      "title" : "華法林加 Q10"
+      "title" : "華法林遇到 Q10"
     },
     {
       "id" : "ssri-serotonin",
@@ -3203,14 +3161,14 @@
       "left" : [
         "drug:ssri"
       ],
-      "reason" : "血清素疊加可能引發血清素症候群（心跳快、發抖、意識混亂）。這一條是「不要」，不是「分開」。先問身心科醫師。",
+      "reason" : "公開資料指出，兩者疊加可能引發血清素症候群（心跳快、發抖、意識混亂）；資料寫的是避免併用，錯開時間沒有用。抗憂鬱劑不要自己停；保健品這邊，聖約翰草、5-HTP 可以先不吃，再問身心科醫師或藥師。",
       "right" : [
         "5htp",
         "stjohnswort"
       ],
       "severity" : 2,
       "source" : "NIH NCCIH — St. John's Wort",
-      "title" : "抗憂鬱劑不要配聖約翰草、5-HTP、色胺酸"
+      "title" : "抗憂鬱劑遇到聖約翰草、5-HTP"
     },
     {
       "id" : "sed-melatonin",
@@ -3218,14 +3176,14 @@
       "left" : [
         "drug:sedative"
       ],
-      "reason" : "鎮靜作用相加，白天可能昏沉、跌倒風險上升。要併用請告訴醫師。",
+      "reason" : "公開資料指出，鎮靜作用會相加，白天可能昏沉、比較容易跌倒。白天覺得昏沉的話，可以記在「身體反應」，回診時「回診前整理」會帶給醫師看。",
       "right" : [
         "melatonin",
         "valerian"
       ],
       "severity" : 1,
       "source" : "NIH NCCIH — Melatonin",
-      "title" : "安眠藥加褪黑激素／纈草"
+      "title" : "安眠藥遇到褪黑激素／纈草"
     },
     {
       "id" : "metformin-b12",
@@ -3233,13 +3191,13 @@
       "left" : [
         "drug:metformin"
       ],
-      "reason" : "Metformin 長期會降低 B12 吸收。有補是好事，建議定期驗血追蹤。",
+      "reason" : "公開資料指出，長期吃 Metformin 會降低 B12 吸收。要不要驗 B12、多久驗一次，回診時可以問醫師。",
       "right" : [
         "b12"
       ],
       "severity" : 0,
       "source" : "NIH ODS — Vitamin B12",
-      "title" : "長期吃 Metformin 補 B12 是合理的"
+      "title" : "長期吃 Metformin 跟 B12"
     },
     {
       "id" : "statin-coq10",
@@ -3247,13 +3205,13 @@
       "left" : [
         "drug:statin"
       ],
-      "reason" : "Statin 會降低體內 Q10，補充有人是為了減少肌肉痠痛。證據不一，但沒有明顯風險，讓醫師知道就好。",
+      "reason" : "公開資料指出，Statin 會降低體內的 Q10，有人補 Q10 是想減少肌肉痠痛，研究結果不一致。「回診前整理」會列出你在吃 Q10，給醫師看就好。",
       "right" : [
         "coq10"
       ],
       "severity" : 0,
       "source" : "NIH NCCIH — Coenzyme Q10",
-      "title" : "Statin 配 Q10"
+      "title" : "Statin 遇到 Q10"
     },
     {
       "id" : "ppi-absorb",
@@ -3261,7 +3219,7 @@
       "left" : [
         "drug:ppi"
       ],
-      "reason" : "胃酸變少，這幾樣吸收都會變差。長期使用者補充是常見做法，定期檢驗比較安心。",
+      "reason" : "公開資料指出，長期吃 PPI 胃酸變少，B12、鎂、鈣的吸收都會變差。要不要驗血、要不要補，回診時可以問醫師。",
       "right" : [
         "b12",
         "ca",
@@ -3277,13 +3235,13 @@
       "left" : [
         "drug:raas"
       ],
-      "reason" : "ACEI、ARB、保鉀利尿劑本身就會讓血鉀升高，再補鉀可能高血鉀。補鉀前一定先問醫師。",
+      "reason" : "公開資料指出，這類藥本身會讓血鉀升高，再補鉀可能讓血鉀過高。你可以先不加含鉀的補充劑或電解質飲品；真的需要補鉀，由開藥的醫師決定。",
       "right" : [
         "k"
       ],
       "severity" : 2,
       "source" : "NIH ODS — Potassium",
-      "title" : "這類降血壓藥加鉀要小心"
+      "title" : "ACEI／ARB／保鉀利尿劑遇到鉀"
     },
     {
       "hours" : 2,
@@ -3292,13 +3250,13 @@
       "left" : [
         "drug:levodopa"
       ],
-      "reason" : "鐵會跟 levodopa 結合，降低藥效。",
+      "reason" : "公開資料指出，鐵會跟 levodopa 結合，讓藥吸收變少。藥的時間不用動；你可以把鐵劑排到跟藥隔 2 小時以上的時段。",
       "right" : [
         "fe"
       ],
       "severity" : 1,
       "source" : "NIH ODS — Iron",
-      "title" : "Levodopa 跟鐵分開 2 小時"
+      "title" : "Levodopa 跟鐵：資料建議隔 2 小時"
     },
     {
       "id" : "antipsy-sjw",
@@ -3306,13 +3264,13 @@
       "left" : [
         "drug:antipsychotic"
       ],
-      "reason" : "聖約翰草會加速這類藥物在肝臟的代謝，血中濃度下降、藥效變差。要吃先問身心科醫師。",
+      "reason" : "公開資料指出，聖約翰草會加快這類藥的代謝，血中濃度下降、藥效變差。藥不要自己停；聖約翰草可以先不吃，再問身心科醫師或藥師。",
       "right" : [
         "stjohnswort"
       ],
       "severity" : 2,
       "source" : "NIH NCCIH — St. John's Wort（CYP3A4 交互作用）",
-      "title" : "抗精神病藥不要配聖約翰草"
+      "title" : "抗精神病藥遇到聖約翰草"
     },
     {
       "id" : "antipsy-sed",
@@ -3320,14 +3278,14 @@
       "left" : [
         "drug:antipsychotic"
       ],
-      "reason" : "鎮靜作用相加，白天可能更昏沉。要併用請告訴醫師。",
+      "reason" : "公開資料指出，鎮靜作用會相加，白天可能更昏沉。白天覺得昏沉的話，可以記在「身體反應」，回診時「回診前整理」會帶給醫師看。",
       "right" : [
         "melatonin",
         "valerian"
       ],
       "severity" : 1,
       "source" : "NIH NCCIH — Melatonin",
-      "title" : "抗精神病藥加褪黑激素／纈草"
+      "title" : "抗精神病藥遇到褪黑激素／纈草"
     },
     {
       "id" : "lithium-caffeine",
@@ -3335,7 +3293,7 @@
       "left" : [
         "drug:lithium"
       ],
-      "reason" : "咖啡因會加快鋰的排出；突然戒咖啡血鋰反而會升。不是不能喝，是每天的量要穩定，並讓醫師知道。",
+      "reason" : "公開資料指出，咖啡因會加快鋰的排出，突然戒咖啡血鋰反而會升。你可以讓每天喝的量維持差不多，不要突然大增或突然戒；打算改變喝咖啡的習慣，先跟醫師說一聲。",
       "right" : [
         "caffeine"
       ],
@@ -3349,13 +3307,13 @@
       "left" : [
         "drug:lithium"
       ],
-      "reason" : "長期鋰鹽可能讓血鈣偏高，再補鈣風險略增。定期驗血就好，不必停。",
+      "reason" : "公開資料指出，長期吃鋰鹽可能讓血鈣偏高，再補鈣風險略增。「回診前整理」會列出你在吃的鈣；要不要驗血鈣，回診時問醫師。",
       "right" : [
         "ca"
       ],
       "severity" : 0,
       "source" : "NIH ODS — Calcium",
-      "title" : "長期吃鋰鹽又補鈣"
+      "title" : "長期吃鋰鹽遇到鈣"
     },
     {
       "id" : "maoi-serotonin",
@@ -3363,14 +3321,14 @@
       "left" : [
         "drug:maoi"
       ],
-      "reason" : "血清素疊加可能引發血清素症候群。這一條是「不要」。先問醫師。",
+      "reason" : "公開資料指出，兩者疊加可能引發血清素症候群；資料寫的是避免併用，錯開時間沒有用。MAO 抑制劑不要自己停；聖約翰草、5-HTP 可以先不吃，再問開藥的醫師或藥師。",
       "right" : [
         "5htp",
         "stjohnswort"
       ],
       "severity" : 2,
       "source" : "NIH NCCIH — St. John's Wort",
-      "title" : "MAO 抑制劑不要配聖約翰草、5-HTP"
+      "title" : "MAO 抑制劑遇到聖約翰草、5-HTP"
     },
     {
       "id" : "diuretic-k",
@@ -3378,7 +3336,7 @@
       "left" : [
         "drug:diuretic"
       ],
-      "reason" : "排鉀型利尿劑會讓血鉀、血鎂流失，補充常是醫師開的；保鉀型則相反。哪一種、要不要補，以醫師為準。",
+      "reason" : "公開資料指出，排鉀型利尿劑會讓血鉀、血鎂流失，保鉀型則相反。你的藥是哪一種，藥袋或藥師可以告訴你；要不要補，照醫師開的。",
       "right" : [
         "k",
         "mg"
@@ -3393,14 +3351,14 @@
       "left" : [
         "drug:corticosteroid"
       ],
-      "reason" : "類固醇長期使用會讓骨質流失，補鈣與維生素D 是常見的保護措施。劑量請問醫師。",
+      "reason" : "公開資料指出，長期使用類固醇會讓骨質流失，補鈣與維生素D 是常見的保護做法。App 會把你吃到的鈣、維生素D 加總對照上限；要吃多少，回診時問醫師。",
       "right" : [
         "ca",
         "vitD"
       ],
       "severity" : 0,
       "source" : "NIH ODS — Calcium",
-      "title" : "長期類固醇補鈣、維生素D 是常見做法"
+      "title" : "長期類固醇跟鈣、維生素D"
     },
     {
       "id" : "cond-htn-decongestant",
@@ -3409,7 +3367,7 @@
         "condition:heartDisease",
         "condition:hypertension"
       ],
-      "reason" : "偽麻黃鹼、麻黃鹼類會收縮血管、升血壓、加快心跳。感冒藥、鼻炎藥常含這類成分，請藥師選不含的。",
+      "reason" : "偽麻黃鹼、麻黃鹼類會收縮血管、升血壓、加快心跳。感冒藥、鼻炎藥常含這類成分。你可以買藥時看藥盒成分有沒有「偽麻黃鹼」「麻黃鹼」，或請藥師幫你挑不含的。",
       "right" : [
         "drug:decongestant"
       ],
@@ -3452,7 +3410,7 @@
       "left" : [
         "condition:kidney"
       ],
-      "reason" : "腎功能不好時這幾種礦物質排不掉，會累積。補充劑、含電解質的飲品都算。",
+      "reason" : "腎功能不好時這幾種礦物質排不掉，會累積。補充劑、含電解質的飲品都算。你可以先不加新的；已經在吃，回診時給醫師看「回診前整理」。",
       "right" : [
         "k",
         "mg",
@@ -3460,7 +3418,7 @@
       ],
       "severity" : 1,
       "source" : "NIH ODS — Potassium、Magnesium、Phosphorus（腎功能不全者警語）",
-      "title" : "腎臟病補鉀、鎂、磷要先問醫師"
+      "title" : "腎臟病遇到鉀、鎂、磷補充劑"
     },
     {
       "id" : "cond-kidney-protein",
@@ -3468,7 +3426,7 @@
       "left" : [
         "condition:kidney"
       ],
-      "reason" : "腎功能不好時蛋白質的代謝產物（尿素、肌酸酐）排不掉；慢性腎臟病常需要限制蛋白質，乳清、BCAA 這類補充劑的量會直接加上去。肌酸還會讓肌酸酐檢驗值上升，讓腎功能看起來更差。",
+      "reason" : "腎功能不好時蛋白質的代謝產物（尿素、肌酸酐）排不掉；慢性腎臟病常需要限制蛋白質，乳清、BCAA 這類補充劑的量會直接加上去。肌酸還會讓肌酸酐檢驗值上升，讓腎功能看起來更差。你可以先不加新的；已經在吃，回診時給醫師看「回診前整理」。",
       "right" : [
         "arginine",
         "bcaa",
@@ -3478,7 +3436,7 @@
       ],
       "severity" : 1,
       "source" : "KDOQI 2020 慢性腎臟病營養臨床指引（非透析 CKD 3–5 期蛋白質 0.55–0.6 g/kg）；NIH ODS — Dietary Supplements for Exercise and Athletic Performance（creatine）",
-      "title" : "腎臟病補蛋白質、胺基酸、肌酸要先問醫師"
+      "title" : "腎臟病遇到蛋白質、胺基酸、肌酸補充劑"
     },
     {
       "id" : "cond-kidney-nsaid",
@@ -3486,7 +3444,7 @@
       "left" : [
         "condition:kidney"
       ],
-      "reason" : "NSAID 會減少腎臟血流，腎臟病患者長期或大量使用會讓腎功能更差。止痛請問醫師有沒有替代。",
+      "reason" : "NSAID 會減少腎臟血流，腎臟病患者長期或大量使用會讓腎功能更差。你可以買止痛藥時看成分（ibuprofen、naproxen 這類是 NSAID）；需要常常止痛，回診時問醫師。",
       "right" : [
         "drug:nsaid"
       ],
@@ -3500,7 +3458,7 @@
       "left" : [
         "condition:liver"
       ],
-      "reason" : "高劑量菸鹼酸（每日數百 mg 以上）有肝功能異常的報告，肝病患者請先問醫師。",
+      "reason" : "高劑量菸鹼酸（每日數百 mg 以上）有肝功能異常的報告。這條只針對成分寫「菸鹼酸」的，不含「菸鹼醯胺」；拿不準是哪一種，可以拿罐子問藥師。",
       "right" : [
         "form:b3.nicotinicAcid"
       ],
@@ -3542,7 +3500,7 @@
       "left" : [
         "condition:diabetes"
       ],
-      "reason" : "高劑量菸鹼酸會讓血糖上升，糖尿病患者服用請追蹤血糖。",
+      "reason" : "高劑量菸鹼酸會讓血糖上升。有在量血糖的話，可以留意開始吃之後有沒有變化。",
       "right" : [
         "form:b3.nicotinicAcid"
       ],
@@ -3556,7 +3514,7 @@
       "left" : [
         "condition:gastricUlcer"
       ],
-      "reason" : "NSAID 會傷胃黏膜，有潰瘍病史者出血風險高。需要止痛請問醫師。",
+      "reason" : "NSAID 會傷胃黏膜，有潰瘍病史者出血風險高。你可以買止痛藥時看成分（ibuprofen、naproxen 這類是 NSAID）；需要常常止痛，回診時問醫師。",
       "right" : [
         "drug:nsaid"
       ],
@@ -3584,7 +3542,7 @@
       "left" : [
         "condition:bleeding"
       ],
-      "reason" : "這些高劑量會再拉長凝血時間。請告訴醫師你在吃這些，手術或拔牙前先停。",
+      "reason" : "公開資料指出，這些高劑量會再拉長凝血時間。排了手術或拔牙時，把「回診前整理」給醫師或牙醫看，問要不要先停、停幾天。",
       "right" : [
         "ginkgo",
         "omega3",
@@ -3606,7 +3564,7 @@
       ],
       "severity" : 1,
       "source" : "NIH ODS — Iodine",
-      "title" : "甲狀腺疾病補碘要先問醫師"
+      "title" : "甲狀腺疾病遇到碘"
     },
     {
       "id" : "cond-prostate-glaucoma-decongestant",
@@ -3615,7 +3573,7 @@
         "condition:glaucoma",
         "condition:prostate"
       ],
-      "reason" : "偽麻黃鹼會讓攝護腺肥大者排尿更困難、青光眼者眼壓升高。",
+      "reason" : "偽麻黃鹼會讓攝護腺肥大者排尿更困難、青光眼者眼壓升高。你可以買藥時看藥盒成分有沒有「偽麻黃鹼」「麻黃鹼」，或請藥師幫你挑不含的。",
       "right" : [
         "drug:decongestant"
       ],
@@ -3643,14 +3601,14 @@
       "left" : [
         "condition:depressionAnxiety"
       ],
-      "reason" : "跟抗憂鬱劑疊加可能引發血清素症候群。要吃先問身心科醫師。",
+      "reason" : "跟抗憂鬱劑疊加可能引發血清素症候群；資料寫的是避免併用。身心科的藥不要自己停；聖約翰草、5-HTP 可以先不吃，再問身心科醫師或藥師。",
       "right" : [
         "5htp",
         "stjohnswort"
       ],
       "severity" : 2,
       "source" : "NIH NCCIH — St. John's Wort",
-      "title" : "身心科用藥中不要自行加聖約翰草、5-HTP"
+      "title" : "身心科用藥中遇到聖約翰草、5-HTP"
     },
     {
       "id" : "cond-preg-folate",
@@ -3664,7 +3622,7 @@
       ],
       "severity" : 0,
       "source" : "國健署 孕前健康檢查與葉酸建議；NIH ODS — Folate",
-      "title" : "備孕補葉酸是對的"
+      "title" : "備孕跟葉酸"
     },
     {
       "id" : "cond-preg-vita",
@@ -3688,7 +3646,7 @@
         "condition:planningPregnancy",
         "condition:pregnant"
       ],
-      "reason" : "口服 A 酸（isotretinoin）致畸胎風險極高。備孕要先停藥，停藥後至少一個月才能懷孕；acitretin 停藥後要更久。請立刻跟皮膚科醫師確認。",
+      "reason" : "公開資料指出，口服 A 酸（isotretinoin）致畸胎風險極高，用藥安全資訊寫明停藥後至少一個月才能懷孕，acitretin 要更久。正在備孕或可能懷孕，請盡快回皮膚科跟醫師說。",
       "right" : [
         "generic:ACITRETIN",
         "generic:ISOTRETINOIN",
@@ -3696,7 +3654,7 @@
       ],
       "severity" : 2,
       "source" : "食藥署 口服 A 酸用藥安全資訊；FDA iPLEDGE",
-      "title" : "備孕／孕期絕對不能用口服 A 酸"
+      "title" : "備孕／孕期遇到口服 A 酸"
     },
     {
       "id" : "cond-cancer-antioxidant",
@@ -3714,7 +3672,7 @@
       ],
       "severity" : 1,
       "source" : "美國 NCI PDQ — Antioxidants and Cancer Prevention；American Cancer Society",
-      "title" : "癌症治療中的高劑量抗氧化劑先問腫瘤科"
+      "title" : "癌症治療中遇到高劑量抗氧化劑"
     },
     {
       "id" : "cond-cancer-sjw",
@@ -3724,13 +3682,13 @@
         "condition:epilepsy",
         "condition:transplant"
       ],
-      "reason" : "聖約翰草會加速肝臟代謝（CYP3A4、P-gp），讓化療藥（irinotecan、imatinib）、抗排斥藥（ciclosporin、tacrolimus）、部分抗癲癇藥的血中濃度下降，有排斥與治療失敗的報告。",
+      "reason" : "聖約翰草會加速肝臟代謝（CYP3A4、P-gp），讓化療藥（irinotecan、imatinib）、抗排斥藥（ciclosporin、tacrolimus）、部分抗癲癇藥的血中濃度下降，有排斥與治療失敗的報告。藥不要自己停；聖約翰草可以先不吃，再問開藥的醫師。",
       "right" : [
         "stjohnswort"
       ],
       "severity" : 2,
       "source" : "NIH NCCIH — St. John's Wort and Depression（藥物交互作用）；FDA 藥品標示",
-      "title" : "治療中不要自行吃聖約翰草"
+      "title" : "化療、抗排斥、抗癲癇治療中遇到聖約翰草"
     },
     {
       "id" : "cond-epilepsy-ginkgo",
@@ -3753,13 +3711,13 @@
         "drug:antineoplastic",
         "drug:immunosuppressant"
       ],
-      "reason" : "聖約翰草加速這些藥的代謝，血中濃度下降。這一條是「不要」。先問醫師。",
+      "reason" : "公開資料指出，聖約翰草會加快這些藥的代謝，血中濃度下降。藥不要自己停；聖約翰草可以先不吃，再問開藥的醫師或藥師。",
       "right" : [
         "stjohnswort"
       ],
       "severity" : 2,
       "source" : "NIH NCCIH — St. John's Wort；FDA 藥品標示",
-      "title" : "化療藥／抗排斥藥不要配聖約翰草"
+      "title" : "化療藥／抗排斥藥遇到聖約翰草"
     },
     {
       "id" : "cond-smoker-betacarotene",
@@ -3777,6 +3735,6 @@
     }
   ],
   "schema" : 2,
-  "updatedAt" : "2026-11-12",
-  "version" : 12
+  "updatedAt" : "2026-11-27",
+  "version" : 13
 }
